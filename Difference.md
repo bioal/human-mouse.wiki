@@ -1,3 +1,9 @@
+102724828
+* This record has been withdrawn by NCBI because the model on which it was based was not predicted in a later annotation.
+
+84953
+* This record was replaced with[ Gene ID: 9645](https://www.ncbi.nlm.nih.gov/gene/9645)
+
 human
 * __NAT1__ ncbigene:9 
 * __NAT2__ ncbigene:10
@@ -6,9 +12,9 @@ mouse
 * __Nat1__ ncbigene:17960
 * __Nat2__ ncbigene:17961
 
-Homologene
+### Homologene
 * NAT1 - Nat2
 * NAT2 - Nat1
 
-NCBI Orthologs
+### NCBI Orthologs
 * NAT1 - Nat1
