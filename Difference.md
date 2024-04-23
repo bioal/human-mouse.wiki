@@ -1,8 +1,11 @@
-102724828
+human 102724828
 * This record has been withdrawn by NCBI because the model on which it was based was not predicted in a later annotation.
 
-84953
+human 84953
 * This record was replaced with[ Gene ID: 9645](https://www.ncbi.nlm.nih.gov/gene/9645)
+
+mouse 100504195
+* This record was replaced with[ Gene ID: 320878](https://www.ncbi.nlm.nih.gov/gene/320878)
 
 human
 * __NAT1__ ncbigene:9 
