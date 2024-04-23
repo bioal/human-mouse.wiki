@@ -23,4 +23,4 @@ many-to-one
 * 60 groups
 
 many-to-many
-* 
+* 10 groups
