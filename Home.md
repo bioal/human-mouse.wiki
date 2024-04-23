@@ -1,19 +1,19 @@
-## HomoloGene
+# HomoloGene
 * 44,233 groups
 
-### human
+## human
 * 18,713 groups for 19,129 genes
 
-### mouse
+## mouse
 * 19,032 groups for 21,207 genes
 
-### human-mouse
+## human-mouse
 * 16,766 groups
 
-one-to-one
+### one-to-one
 * 16,482 groups
 
-not one-to-one
+### not one-to-one
 * 284 groups
 
 one-to-many
