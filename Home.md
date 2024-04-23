@@ -24,3 +24,7 @@ many-to-one
 
 many-to-many
 * 10 groups
+
+# NCBI Orthologs
+
+* 16,776 one-to-one pairs
