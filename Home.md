@@ -15,3 +15,12 @@ one-to-one
 
 not one-to-one
 * 284 groups
+
+one-to-many
+* 214 groups
+
+many-to-one
+* 60 groups
+
+many-to-many
+* 
