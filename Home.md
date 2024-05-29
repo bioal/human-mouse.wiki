@@ -28,5 +28,5 @@ many-to-many
 # NCBI Orthologs
 
 * __16,776:__ one-to-one pairs
-  * __15,679:__ preserved from HomoloGene
-  * __112:__ included in one-to-many or many-to-many
+  * __15,679:__ preserved from __HomoloGene__
+  * __112:__ included in one-to-many or many-to-many __HomoloGene__
