@@ -30,3 +30,4 @@ many-to-many
 * __16,776:__ one-to-one pairs
   * __15,679:__ preserved from __HomoloGene__
   * __112:__ included in one-to-many or many-to-many __HomoloGene__
+  * __985:__ new __NCBI Orthologs__ pairs
