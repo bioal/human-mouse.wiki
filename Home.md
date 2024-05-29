@@ -28,3 +28,4 @@ many-to-many
 # NCBI Orthologs
 
 * 16,776 one-to-one pairs
+  * 15,679 preserved
