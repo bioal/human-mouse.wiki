@@ -27,6 +27,6 @@ many-to-many
 
 # NCBI Orthologs
 
-* 16,776 one-to-one pairs
-  * 15,679 preserved from HomoloGene
-  * 112 included in one-to-many or many-to-many
+* __16,776:__ one-to-one pairs
+  * __15,679:__ preserved from HomoloGene
+  * __112:__ included in one-to-many or many-to-many
