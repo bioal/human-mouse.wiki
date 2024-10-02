@@ -1,4 +1,4 @@
-# NCBI Orthologsとの比較
+# NCBI Orthologsとの差
 
 * __16,776:__ one-to-one pairs
   * __15,679:__ preserved from __HomoloGene__
