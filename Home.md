@@ -31,3 +31,4 @@ many-to-many
   * __15,679:__ preserved from __HomoloGene__
   * __112:__ included in one-to-many or many-to-many __HomoloGene__
   * __985:__ new __NCBI Orthologs__ pairs
+* __Table:__ [human_mouse.tsv](https://github.com/dbcls/ncbi-orthologs-rdf/blob/main/tsv/human_mouse.tsv)
