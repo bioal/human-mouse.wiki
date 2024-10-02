@@ -1,3 +1,11 @@
+# NCBI Orthologsとの比較
+
+* __16,776:__ one-to-one pairs
+  * __15,679:__ preserved from __HomoloGene__
+  * __112:__ included in one-to-many or many-to-many __HomoloGene__
+  * __985:__ new __NCBI Orthologs__ pairs
+* __Table:__ [human_mouse.tsv](https://github.com/dbcls/ncbi-orthologs-rdf/blob/main/tsv/human_mouse.tsv)
+
 # HomoloGene
 * 44,233 groups
 
@@ -24,11 +32,3 @@ many-to-one
 
 many-to-many
 * 10 groups
-
-# NCBI Orthologs
-
-* __16,776:__ one-to-one pairs
-  * __15,679:__ preserved from __HomoloGene__
-  * __112:__ included in one-to-many or many-to-many __HomoloGene__
-  * __985:__ new __NCBI Orthologs__ pairs
-* __Table:__ [human_mouse.tsv](https://github.com/dbcls/ncbi-orthologs-rdf/blob/main/tsv/human_mouse.tsv)
