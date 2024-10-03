@@ -9,7 +9,7 @@
 * 19,032 groups for 21,207 genes
 
 ## human-mouse
-* 16,766 groups
+* 16,766 groups が、ヒトとマウス、両方の遺伝子を含んでいる.
 
 ### one-to-one
 * 16,482 groups
