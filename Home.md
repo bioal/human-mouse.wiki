@@ -25,13 +25,11 @@ many-to-one
 many-to-many
 * 10 groups
 
-# NCBI Orthologsとの差
-
-* __16,776:__ one-to-one pairs
-  * __15,679:__ preserved from __HomoloGene__
+# NCBI Orthologs
+* [16,776 pairs](https://github.com/dbcls/ncbi-orthologs-rdf/blob/main/tsv/human_mouse.tsv): 全て、1対1の対応関係であった
+  * __15,679__ pairs は、__HomoloGene__ から変わっていない
   * __112:__ included in one-to-many or many-to-many __HomoloGene__
   * __985:__ new __NCBI Orthologs__ pairs
-* __Table:__ [human_mouse.tsv](https://github.com/dbcls/ncbi-orthologs-rdf/blob/main/tsv/human_mouse.tsv)
 
 human 102724828
 * This record has been withdrawn by NCBI because the model on which it was based was not predicted in a later annotation.
