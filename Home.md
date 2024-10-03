@@ -1,5 +1,6 @@
 # HomoloGene
-* 44,233 groups
+* ヒト、マウス、動物、植物、菌類など、モデル生物を中心に、21生物種の遺伝子が含まれる.
+* 44,233 の HomoloGene groupsからなる.
 
 ## human
 * 18,713 groups for 19,129 genes
