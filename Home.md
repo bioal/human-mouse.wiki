@@ -1,3 +1,20 @@
+human, mouseのゲノムのIDを抽出するには、
+
+```
+$ cat ~/data/ncbi-genomes/assembly_summary_refseq.txt | extract_human_mouse.pl -r | vt
+#assembly_accession  bioproject  biosample  wgs_master  refseq_category   taxid  species_taxid  organism_name  infraspecific_name  isolate  version_status  assembly_level  release_type  genome_rep  seq_rel_date  asm_name    asm_submitter                gbrs_paired_asm   paired_asm_comp  ftp_path                                                                              excluded_from_refseq  relation_to_type_material  asm_not_live_date  assembly_type          group                 genome_size  genome_size_ungapped  gc_percent  replicon_count  scaffold_count  contig_count  annotation_provider  annotation_name              annotation_date  total_gene_count  protein_coding_gene_count  non_coding_gene_count  pubmed_id
+GCF_000001405.40     PRJNA168    na         na          reference genome  9606   9606           Homo sapiens   na                  na       latest          Chromosome      Patch         Full        2022-02-03    GRCh38.p14  Genome Reference Consortium  GCA_000001405.29  different        https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/GCF_000001405.40_GRCh38.p14  na                    na                         na                 haploid-with-alt-loci  vertebrate_mammalian  3099441038   2948318359            41.000000   24              470             35611         NCBI RefSeq          GCF_000001405.40-RS_2024_08  2024-08-23       59715             20078                      22163                  7219534;10508508;10830953;11237011;11780052;12508121;12815422;12853948;14574404;15057823;15057824;15164053;15164054;15372022;15496913;15616553;15772651;15815621;16177791;16421571;16541075;16554811;16572171;16625196;16641997;16710414;18477386
+GCF_000001635.27     PRJNA169    na         na          reference genome  10090  10090          Mus musculus   strain=C57BL/6J     na       latest          Chromosome      Major         Full        2020-06-24    GRCm39      Genome Reference Consortium  GCA_000001635.9   identical        https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/635/GCF_000001635.27_GRCm39      na                    na                         na                 haploid                vertebrate_mammalian  2728206152   2654605538            42.000000   21              101             21254         NCBI RefSeq          GCF_000001635.27-RS_2024_02  2024-02-01       50763             22198                      17705                  12954771;19468303;21750661
+```
+
+human, mouse のFASTAファイルを、faa/ ディレクトリ内にダウンロードするには、
+```
+$ cat ~/data/ncbi-genomes/assembly_summary_refseq.txt | extract_human_mouse.pl -r | get_faa_files.pl -o faa
+Download: GCF_000001405.40_GRCh38.p14_protein.faa.gz
+Download: GCF_000001635.27_GRCm39_protein.faa.gz
+$ gz faa/*.gz
+```
+
 # HomoloGene
 * ヒト、マウス、動物、植物、菌類など、モデル生物を中心に、21生物種の遺伝子が含まれている.
 * 44,233 の HomoloGene groupsからなる.
