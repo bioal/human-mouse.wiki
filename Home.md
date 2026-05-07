@@ -7,6 +7,8 @@ $ cat assembly_summary_refseq.eukaryote_reference | get_faa_files.pl -o faa > do
 $ gz faa/*.gz
 ```
 
+# human-mouse
+
 human, mouseのゲノムのIDを抽出するには、
 
 ```
